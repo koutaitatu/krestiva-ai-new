@@ -10,13 +10,13 @@
 <header class="head"><div class="brand">KRESTIVA AI<small>BOAT RACE INTELLIGENCE</small></div><span class="tag">BEGINNER MODE</span></header><main class="wrap">
 <section class="screen" id="home"><div class="help"><b>この画面でできること</b><br>開催場を選び、AI予想や成績を確認できます。迷ったら「レース」から始めましょう。</div><div class="hero"><small>TODAY'S BOAT RACE</small><h1>今日のボートレース</h1><p>開催・予想・成績をひと目で確認できます</p></div><div class="grid"><a class="tile" href="#races"><b>🚤</b>レース選択</a><a class="tile" href="#prediction"><b>✦</b>AI予想</a><a class="tile" href="#funds"><b>▤</b>資金配分</a><a class="tile" href="#results"><b>▥</b>成績分析</a></div><div class="panel"><h2>本日の開催（サンプル）</h2><div class="row">蒲郡（一般） <span class="tag">開催中</span></div><div class="row">鳴門（一般） <span class="tag">開催中</span></div><div class="row">住之江（一般） <span class="tag">開催中</span></div></div><div class="panel"><h2>今日の開催（デザイン用数値）</h2><div class="stats"><div><small>的中率</small><strong>52.3%</strong></div><div><small>回収率</small><strong>118.6%</strong></div><div><small>収支</small><strong>+¥186k</strong></div></div></div><p class="sample">※すべて架空のサンプルです。実際の予想・投票機能はありません。</p></section>
 <section class="screen" id="races">
-<div class="race-toolbar"><div><small>BOAT RACE / RACE SELECT</small><h1>レース選択</h1><p>全国24場・全レースを一覧から選択</p></div><div class="race-date">📅 本日の開催（サンプル）</div></div>
+<div class="race-toolbar"><div><small>BOAT RACE / RACE SELECT</small><h1>レース選択</h1><p>全国24場・全レースを一覧から選択</p></div><button type="button" class="race-date" id="refreshSchedule">↻ 開催情報を更新</button></div>
 <div class="race-tabs" role="tablist"><button type="button" class="active" data-race-tab="all">開催場一覧（24場）</button><button type="button" data-race-tab="favorites">お気に入り</button><button type="button" data-race-tab="featured">注目レース</button><button type="button" data-race-tab="saved">保存したレース</button></div>
 <div class="race-summary"><div><small>開催場</small><b>24場</b></div><div><small>開催レース</small><b>288R</b></div><div><small>AI予想済み</small><b>288R</b></div><div><small>結果照合済み</small><b>0R</b></div><div><small>進捗</small><b>0%</b></div></div>
-<div class="race-dashboard"><div class="race-left"><div class="panel"><h2>全国24場の開催状況</h2><p class="sample">● 開催中　● 未開催　☀ デイ　☾ ナイター（表示はレイアウト確認用）</p><div class="venue-grid"><button type="button" class="venue-card" data-venue="桐生"><span class="venue-dot"></span><b>桐生</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="戸田"><span class="venue-dot"></span><b>戸田</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="江戸川"><span class="venue-dot"></span><b>江戸川</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="平和島"><span class="venue-dot"></span><b>平和島</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="多摩川"><span class="venue-dot"></span><b>多摩川</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="浜名湖"><span class="venue-dot"></span><b>浜名湖</b><small>1R–12R</small></button><button type="button" class="venue-card selected" data-venue="蒲郡"><span class="venue-dot"></span><b>蒲郡</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="常滑"><span class="venue-dot"></span><b>常滑</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="津"><span class="venue-dot"></span><b>津</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="三国"><span class="venue-dot"></span><b>三国</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="びわこ"><span class="venue-dot"></span><b>びわこ</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="住之江"><span class="venue-dot"></span><b>住之江</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="尼崎"><span class="venue-dot"></span><b>尼崎</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="鳴門"><span class="venue-dot"></span><b>鳴門</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="丸亀"><span class="venue-dot"></span><b>丸亀</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="児島"><span class="venue-dot"></span><b>児島</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="宮島"><span class="venue-dot"></span><b>宮島</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="徳山"><span class="venue-dot"></span><b>徳山</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="下関"><span class="venue-dot"></span><b>下関</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="若松"><span class="venue-dot"></span><b>若松</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="芦屋"><span class="venue-dot"></span><b>芦屋</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="福岡"><span class="venue-dot"></span><b>福岡</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="唐津"><span class="venue-dot"></span><b>唐津</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="大村"><span class="venue-dot"></span><b>大村</b><small>1R–12R</small></button></div></div></div>
-<div class="race-right"><div class="panel venue-detail"><div class="venue-detail-head"><div><small>選択中の開催場</small><h2 id="venueHeading">蒲郡</h2></div><span class="tag">サンプル表示</span></div><div class="venue-facts"><div><small>開催日程</small><b>本日の開催（仮表示）</b></div><div><small>水面・気象</small><b>データ未接続</b></div><div><small>レース数</small><b>全12R（サンプル）</b></div></div><h2>レース一覧 <span class="sample" id="raceVenueLabel">（蒲郡）</span></h2><div class="race-list"><button type="button" class="race-row" data-race="1"><b>1R</b><span>10:40</span><em>A</em><span class="race-stars">★★☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="2"><b>2R</b><span>11:08</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="3"><b>3R</b><span>11:36</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="4"><b>4R</b><span>12:04</span><em>B</em><span class="race-stars">★★☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="5"><b>5R</b><span>12:32</span><em>A</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="6"><b>6R</b><span>13:00</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row selected" data-race="7"><b>7R</b><span>13:28</span><em>B</em><span class="race-stars">★★☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="8"><b>8R</b><span>13:56</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="9"><b>9R</b><span>14:24</span><em>A</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="10"><b>10R</b><span>14:52</span><em>B</em><span class="race-stars">★★☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="11"><b>11R</b><span>15:20</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="12"><b>12R</b><span>15:48</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button></div><div class="race-empty" id="raceEmpty">このタブに表示できる開催場はありません。</div><div class="race-actions"><a class="race-primary" id="goPrediction" href="#prediction">✦ 選択したレースでAI予想へ</a></div></div></div></div>
+<div class="race-dashboard"><div class="race-left"><div class="panel"><h2>全国24場の開催状況</h2><p class="sample" id="scheduleStatus">開催情報を取得しています…</p><div class="venue-grid"><button type="button" class="venue-card" data-venue="桐生"><span class="venue-dot"></span><b>桐生</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="戸田"><span class="venue-dot"></span><b>戸田</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="江戸川"><span class="venue-dot"></span><b>江戸川</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="平和島"><span class="venue-dot"></span><b>平和島</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="多摩川"><span class="venue-dot"></span><b>多摩川</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="浜名湖"><span class="venue-dot"></span><b>浜名湖</b><small>1R–12R</small></button><button type="button" class="venue-card selected" data-venue="蒲郡"><span class="venue-dot"></span><b>蒲郡</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="常滑"><span class="venue-dot"></span><b>常滑</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="津"><span class="venue-dot"></span><b>津</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="三国"><span class="venue-dot"></span><b>三国</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="びわこ"><span class="venue-dot"></span><b>びわこ</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="住之江"><span class="venue-dot"></span><b>住之江</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="尼崎"><span class="venue-dot"></span><b>尼崎</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="鳴門"><span class="venue-dot"></span><b>鳴門</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="丸亀"><span class="venue-dot"></span><b>丸亀</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="児島"><span class="venue-dot"></span><b>児島</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="宮島"><span class="venue-dot"></span><b>宮島</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="徳山"><span class="venue-dot"></span><b>徳山</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="下関"><span class="venue-dot"></span><b>下関</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="若松"><span class="venue-dot"></span><b>若松</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="芦屋"><span class="venue-dot"></span><b>芦屋</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="福岡"><span class="venue-dot"></span><b>福岡</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="唐津"><span class="venue-dot"></span><b>唐津</b><small>1R–12R</small></button><button type="button" class="venue-card" data-venue="大村"><span class="venue-dot"></span><b>大村</b><small>1R–12R</small></button></div></div></div>
+<div class="race-right"><div class="panel venue-detail"><div class="venue-detail-head"><div><small>選択中の開催場</small><h2 id="venueHeading">蒲郡</h2></div><span class="tag" id="scheduleTag">取得待ち</span></div><div class="venue-facts"><div><small>開催日程</small><b id="meetingInfo">取得待ち</b></div><div><small>水面・気象</small><b id="weatherInfo">公式情報を確認してください</b></div><div><small>レース数</small><b id="raceCountInfo">取得待ち</b></div></div><h2>レース一覧 <span class="sample" id="raceVenueLabel">（蒲郡）</span></h2><div class="race-list"><button type="button" class="race-row" data-race="1"><b>1R</b><span>10:40</span><em>A</em><span class="race-stars">★★☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="2"><b>2R</b><span>11:08</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="3"><b>3R</b><span>11:36</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="4"><b>4R</b><span>12:04</span><em>B</em><span class="race-stars">★★☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="5"><b>5R</b><span>12:32</span><em>A</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="6"><b>6R</b><span>13:00</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row selected" data-race="7"><b>7R</b><span>13:28</span><em>B</em><span class="race-stars">★★☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="8"><b>8R</b><span>13:56</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="9"><b>9R</b><span>14:24</span><em>A</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="10"><b>10R</b><span>14:52</span><em>B</em><span class="race-stars">★★☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="11"><b>11R</b><span>15:20</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button><button type="button" class="race-row" data-race="12"><b>12R</b><span>15:48</span><em>B</em><span class="race-stars">★☆☆</span><strong>AI予想済み</strong></button></div><div class="race-empty" id="raceEmpty">このタブに表示できる開催場はありません。</div><div class="race-actions"><a class="race-primary" id="goPrediction" href="#prediction">✦ 選択したレースでAI予想へ</a></div></div></div></div>
 <div class="panel race-selected"><b>選択中：</b><span id="selectedRace">蒲郡 7R</span><span class="sample">※開催状況・時刻・AI済み表示はすべて架空のサンプルです。実データ接続前です。</span></div>
-</section>
+
 <section class="screen" id="prediction"><div class="help"><b>AI予想の見方</b><br>本命はAIが中心と判断した買い目、根拠は判断材料です。信頼度は的中を保証する数字ではありません。</div><div class="heading"><small>AI PREDICTION</small><h1>AI予想（蒲郡 7R）</h1><p>予想根拠と買い目の表示見本</p></div><div class="grid"><div class="panel"><h2>RIDE SIDE予想</h2><div class="row">1着 <b class="boat b4">4</b></div><div class="row">2着 <b class="boat">1</b></div><div class="row">3着 <b class="boat b2">2</b></div></div><div class="panel"><h2>NEW AI予想</h2><div class="row">1着 <b class="boat b4">4</b></div><div class="row">2着 <b class="boat b2">2</b></div><div class="row">3着 <b class="boat">1</b></div></div></div><div class="panel"><h2>総合評価（推奨サンプル）</h2><div class="highlight" style="font-size:25px">4-1-2　信頼度 82%</div></div><div class="panel"><h2>予想の根拠</h2><div class="row">④ 展示タイム・STが安定</div><div class="row">① 2連対率が高く展開有利</div><div class="row">② 直近の足色が良好</div></div><div class="panel"><h2>推奨買い目（例）</h2><div class="row">3連単　4-1-2（本命）</div><div class="row">3連単　4-2-1（押さえ）</div><div class="row">3連単　1-4-2（押さえ）</div></div></section>
 <section class="screen" id="odds"><div class="help"><b>オッズの見方</b><br>オッズは的中時の払戻倍率の目安です。数値は変動するため、購入前に最新情報を確認します。</div><div class="heading"><small>ODDS</small><h1>オッズ（蒲郡 7R）</h1><p>オッズ変動と合成オッズの表示見本</p></div><div class="panel"><h2>最新オッズ（サンプル）</h2><table><tr><th>順位</th><th>買い目</th><th>オッズ</th></tr><tr><td>1</td><td>4-1-2</td><td>5.4</td></tr><tr><td>2</td><td>4-2-1</td><td>6.8</td></tr><tr><td>3</td><td>1-4-2</td><td>7.5</td></tr><tr><td>4</td><td>2-4-1</td><td>9.1</td></tr></table></div><div class="panel"><h2>オッズ変動（4-1-2）</h2><div class="row">前回 5.9 → 最新 5.4 <b class="tag">↓ 8.5%</b></div></div><div class="panel"><h2>合成オッズ（サンプル）</h2><div class="highlight" style="font-size:24px">5.8　期待値：高</div></div></section>
 <section class="screen" id="funds"><div class="help"><b>資金配分の見方</b><br>予算を決め、買い目ごとの金額を確認する画面です。無理のない範囲で利用し、損失を取り戻そうと金額を増やさないでください。</div><div class="heading"><small>BET ALLOCATION</small><h1>資金配分（蒲郡 7R）</h1><p>買い目と購入金額の表示見本</p></div><div class="panel"><h2>投資設定（計算テスト）</h2><label style="display:block;font-size:12px;margin:8px 0">1レース予算（円）<input id="budgetInput" type="number" min="100" step="100" value="10000" style="display:block;width:100%;margin-top:6px;padding:12px;border-radius:9px;background:#061b2d;color:#fff;border:1px solid #28516c;font-size:16px"></label><label style="display:block;font-size:12px;margin:12px 0">配分タイプ<select id="allocationMode" style="display:block;width:100%;margin-top:6px;padding:12px;border-radius:9px;background:#061b2d;color:#fff;border:1px solid #28516c;font-size:16px"><option value="balanced">バランス型</option><option value="favorite">本命重視</option><option value="spread">均等型</option></select></label><div class="row">配分合計 <b id="allocationTotal">10,000円</b></div></div><div class="panel"><h2>推奨買い目と資金配分（例）</h2><table><tr><th>買い目</th><th>オッズ</th><th>購入金額</th></tr><tr><td>4-1-2</td><td>5.4</td><td id="alloc1">4,000円</td></tr><tr><td>4-2-1</td><td>6.8</td><td id="alloc2">3,000円</td></tr><tr><td>1-4-2</td><td>7.5</td><td id="alloc3">2,000円</td></tr><tr><td>2-4-1</td><td>9.1</td><td id="alloc4">1,000円</td></tr><tr><th>合計</th><th></th><th id="allocSum">10,000円</th></tr></table></div><div class="panel"><h2>配分の考え方</h2><p style="font-size:12px;line-height:1.7">本命を厚めにしつつ、オッズ妙味のある買い目で回収バランスを確認します。実際の投票・購入は行いません。</p></div></section>
@@ -93,31 +93,109 @@
 
 <script>
 (function(){
- var venues=["桐生","戸田","江戸川","平和島","多摩川","浜名湖","蒲郡","常滑","津","三国","びわこ","住之江","尼崎","鳴門","丸亀","児島","宮島","徳山","下関","若松","芦屋","福岡","唐津","大村"];
- var fav=["桐生","蒲郡","住之江","徳山","唐津","大村"];
- var featured=["蒲郡","住之江","唐津","大村"];
- var cards=[...document.querySelectorAll('.venue-card')],races=[...document.querySelectorAll('.race-row')];
- var tabs=[...document.querySelectorAll('[data-race-tab]')];
- var venue="蒲郡",race=7;
- var selected=document.getElementById('selectedRace'),heading=document.getElementById('venueHeading'),label=document.getElementById('raceVenueLabel');
- var empty=document.getElementById('raceEmpty'),go=document.getElementById('goPrediction');
- function sync(){
-  selected.textContent=venue+" "+race+"R";heading.textContent=venue;label.textContent="（"+venue+"）";
-  cards.forEach(b=>b.classList.toggle('selected',b.dataset.venue===venue));
-  races.forEach(b=>b.classList.toggle('selected',Number(b.dataset.race)===race));
-  ["prediction","odds","funds"].forEach(id=>{var el=document.querySelector("#"+id+" .heading h1");if(el){var t=id==="prediction"?"AI予想":id==="odds"?"オッズ":"資金配分";el.textContent=t+"（"+venue+" "+race+"R）";}});
-  if(go)go.href="#prediction";
+ const venueNames=["桐生","戸田","江戸川","平和島","多摩川","浜名湖","蒲郡","常滑","津","三国","びわこ","住之江","尼崎","鳴門","丸亀","児島","宮島","徳山","下関","若松","芦屋","福岡","唐津","大村"];
+ const codeToName={1:"桐生",2:"戸田",3:"江戸川",4:"平和島",5:"多摩川",6:"浜名湖",7:"蒲郡",8:"常滑",9:"津",10:"三国",11:"びわこ",12:"住之江",13:"尼崎",14:"鳴門",15:"丸亀",16:"児島",17:"宮島",18:"徳山",19:"下関",20:"若松",21:"芦屋",22:"福岡",23:"唐津",24:"大村"};
+ const cards=[...document.querySelectorAll('.venue-card')];
+ const list=document.querySelector('.race-list');
+ const status=document.getElementById('scheduleStatus');
+ const tag=document.getElementById('scheduleTag');
+ const meeting=document.getElementById('meetingInfo');
+ const weather=document.getElementById('weatherInfo');
+ const raceCount=document.getElementById('raceCountInfo');
+ const disclaimer=document.getElementById('scheduleDisclaimer');
+ const refresh=document.getElementById('refreshSchedule');
+ const selected=document.getElementById('selectedRace');
+ const heading=document.getElementById('venueHeading');
+ const label=document.getElementById('raceVenueLabel');
+ const summary=document.querySelectorAll('.race-summary b');
+ let currentVenue="蒲郡",currentRace=7,liveData=null;
+ function dateJST(){
+  const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+  const o={};p.forEach(x=>o[x.type]=x.value);return o.year+o.month+o.day;
  }
- function filter(tab){
-  tabs.forEach(t=>t.classList.toggle('active',t.dataset.raceTab===tab));
-  var shown=0;
-  cards.forEach(b=>{var v=b.dataset.venue;var ok=tab==="all"||(tab==="favorites"&&fav.includes(v))||(tab==="featured"&&featured.includes(v))||(tab==="saved"&&false);b.hidden=!ok;if(ok)shown++;});
-  empty.classList.toggle('show',shown===0);
+ function updateSelection(){
+  if(selected)selected.textContent=currentVenue+" "+currentRace+"R";
+  if(heading)heading.textContent=currentVenue;
+  if(label)label.textContent="（"+currentVenue+"）";
+  cards.forEach(b=>b.classList.toggle('selected',b.dataset.venue===currentVenue));
+  ["prediction","odds","funds"].forEach(id=>{const el=document.querySelector("#"+id+" .heading h1");if(el){const t=id==="prediction"?"AI予想":id==="odds"?"オッズ":"資金配分";el.textContent=t+"（"+currentVenue+" "+currentRace+"R）";}});
  }
- cards.forEach(b=>b.addEventListener('click',()=>{venue=b.dataset.venue;sync();}));
- races.forEach(b=>b.addEventListener('click',()=>{race=Number(b.dataset.race);sync();}));
- tabs.forEach(t=>t.addEventListener('click',()=>filter(t.dataset.raceTab)));
- filter('all');sync();
+ function renderRaceList(stadium){
+  if(!list)return;
+  list.innerHTML="";
+  const races=stadium&&stadium.races?stadium.races:{};
+  const keys=Object.keys(races).sort((a,b)=>Number(a)-Number(b));
+  keys.forEach(k=>{
+   const r=races[k]||{};
+   const btn=document.createElement('button');btn.type='button';btn.className='race-row'+(Number(k)===currentRace?' selected':'');btn.dataset.race=k;
+   const closed=r.closed_at?new Date(r.closed_at.replace(' ','T')+'+09:00'):null;
+   const time=closed&&!isNaN(closed.getTime())?new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit'}).format(closed):'時刻未取得';
+   const grade=r.grade_number_source||r.grade_number||'—';
+   const title=r.title||r.subtitle||'';
+   btn.innerHTML='<b>'+k+'R</b><span>'+time+'</span><em>'+String(grade)+'</em><span class="race-stars">'+(r.result?'結果あり':'開催情報')+'</span><strong>'+(r.racers?'出走表あり':'情報未取得')+'</strong>';
+   if(title)btn.title=title;
+   btn.addEventListener('click',()=>{currentRace=Number(k);updateSelection();renderRaceList(liveData.programs.stadiums[String(Object.keys(codeToName).find(n=>codeToName[n]===currentVenue))]);});
+   list.appendChild(btn);
+  });
+  if(!keys.length){list.innerHTML='<div class="race-empty show">本日の開催データはありません。</div>';}
+  if(raceCount)raceCount.textContent=keys.length+'R';
+  if(meeting)meeting.textContent=keys.length?'開催データあり':'本日開催なし';
+ }
+ function selectVenue(name){
+  currentVenue=name;updateSelection();
+  if(!liveData)return;
+  const code=Object.keys(codeToName).find(n=>codeToName[n]===name);
+  const stadium=liveData.programs&&liveData.programs.stadiums?liveData.programs.stadiums[String(code)]:null;
+  renderRaceList(stadium);
+  if(weather)weather.textContent='気象情報は直前情報で確認';
+  const first=stadium&&stadium.races?Object.keys(stadium.races).map(Number).sort((a,b)=>a-b)[0]:null;
+  if(first){currentRace=first;updateSelection();renderRaceList(stadium);}
+ }
+ async function loadSchedule(){
+  if(status)status.textContent='開催情報を取得中…';
+  if(tag)tag.textContent='更新中';
+  if(refresh)refresh.disabled=true;
+  const d=dateJST(),url='https://boatraceopenapi.github.io/api/v1/'+d.slice(0,4)+'/'+d+'.json';
+  try{
+   const response=await fetch(url,{cache:'no-store'});
+   if(!response.ok)throw new Error('HTTP '+response.status);
+   const data=await response.json();
+   if(!data.programs||!data.programs.stadiums)throw new Error('JSON schema mismatch');
+   liveData=data;
+   const active=new Set(Object.keys(data.programs.stadiums).map(k=>codeToName[Number(k)]).filter(Boolean));
+   let totalRaces=0;
+   cards.forEach(b=>{
+    const name=b.dataset.venue,code=Object.keys(codeToName).find(n=>codeToName[n]===name);
+    const stadium=data.programs.stadiums[String(code)];
+    const count=stadium&&stadium.races?Object.keys(stadium.races).length:0;
+    totalRaces+=count;
+    const dot=b.querySelector('.venue-dot'),small=b.querySelector('small');
+    if(dot)dot.style.background=active.has(name)?'var(--green)':'#73869a';
+    if(small)small.textContent=count?count+'R 開催中':'本日開催なし';
+    b.dataset.active=count?'true':'false';
+   });
+   if(summary.length>=5){summary[0].textContent=active.size+'場';summary[1].textContent=totalRaces+'R';summary[2].textContent='—';summary[3].textContent=Object.values(data.programs.stadiums).reduce((n,s)=>n+Object.values(s.races||{}).filter(r=>r.result).length,0)+'R';summary[4].textContent='—';}
+   if(status)status.textContent='● 開催データあり　● 本日開催なし　更新：'+new Date().toLocaleTimeString('ja-JP',{timeZone:'Asia/Tokyo',hour:'2-digit',minute:'2-digit'});
+   if(tag)tag.textContent='実データ取得';
+   if(disclaimer)disclaimer.textContent='出典：Boatrace Open API（非公式・約10分間隔更新）。重要情報は公式サイトでも確認してください。AI予想・オッズは未接続です。';
+   const currentCode=Object.keys(codeToName).find(n=>codeToName[n]===currentVenue);
+   if(!active.has(currentVenue)){currentVenue=active.size?codeToName[Number([...active][0]&&Object.keys(codeToName).find(n=>codeToName[n]===[...active][0]))]||[...active][0]:"桐生";}
+   const available=Object.keys(data.programs.stadiums).map(Number).sort((a,b)=>a-b);
+   if(!available.some(n=>codeToName[n]===currentVenue)&&available.length)currentVenue=codeToName[available[0]];
+   const stadiumCode=Object.keys(codeToName).find(n=>codeToName[n]===currentVenue);
+   const stadium=data.programs.stadiums[String(stadiumCode)];
+   selectVenue(currentVenue);
+  }catch(e){
+   if(status)status.textContent='開催情報を取得できませんでした（'+e.message+'）';
+   if(tag)tag.textContent='取得失敗';
+   if(disclaimer)disclaimer.textContent='ライブデータ未取得のため開催状況を表示していません。公式サイトで確認してください。';
+   cards.forEach(b=>{const small=b.querySelector('small');if(small)small.textContent='状態未取得';const dot=b.querySelector('.venue-dot');if(dot)dot.style.background='#73869a';});
+   if(list)list.innerHTML='<div class="race-empty show">データを取得できません。時間をおいて更新してください。</div>';
+  }finally{if(refresh)refresh.disabled=false;}
+ }
+ cards.forEach(b=>b.addEventListener('click',()=>selectVenue(b.dataset.venue)));
+ if(refresh)refresh.addEventListener('click',loadSchedule);
+ updateSelection();loadSchedule();
 })();
 </script>
 </body></html>
