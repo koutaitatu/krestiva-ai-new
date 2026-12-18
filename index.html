@@ -6,7 +6,52 @@
 .race-toolbar{display:flex;justify-content:space-between;align-items:end;gap:12px;padding:10px 3px 16px}.race-toolbar small{color:var(--cyan);letter-spacing:2px}.race-toolbar h1{font-size:25px;margin:5px 0}.race-toolbar p{font-size:12px;color:var(--muted);margin:0}.race-date{border:1px solid var(--line);border-radius:9px;padding:10px;font-size:12px;color:#dceaf4}.race-tabs{display:grid;grid-template-columns:repeat(4,1fr);background:#0b2034;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:12px}.race-tabs button{text-align:center;padding:10px 4px;font-size:11px;border:0;border-right:1px solid var(--line);background:#0b2034;color:#edf7ff}.race-tabs button.active{background:#087cf4;color:white;font-weight:800}.race-summary{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin:12px 0}.race-summary div{background:#102b43;border:1px solid var(--line);border-radius:9px;padding:10px;text-align:center}.race-summary small,.venue-facts small{display:block;color:var(--muted);font-size:10px}.race-summary b{display:block;font-size:18px;margin-top:4px}.race-dashboard{display:grid;grid-template-columns:1fr 1fr;gap:10px}.race-dashboard .panel{margin:0}.venue-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.venue-card{background:#091f33;color:#edf7ff;border:1px solid #31516a;border-radius:8px;padding:9px 4px;text-align:left;min-height:54px}.venue-card b{font-size:12px}.venue-card small{display:block;color:var(--muted);font-size:9px;margin:3px 0 0 13px}.venue-card.selected{border:2px solid var(--blue);background:#103d5a}.venue-card[hidden]{display:none}.race-empty{display:none;color:var(--muted);padding:18px;text-align:center;font-size:12px}.race-empty.show{display:block}.venue-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--green);margin-right:5px}.venue-detail-head{display:flex;justify-content:space-between;align-items:center;background:linear-gradient(110deg,#0b3b5a,#153e65);padding:12px;border-radius:9px;margin-bottom:10px}.venue-detail-head small{color:#b7d5e7}.venue-detail-head h2{font-size:19px;margin:3px 0 0}.venue-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:#0b2034;border-radius:8px;padding:10px;margin-bottom:12px}.venue-facts b{font-size:11px}.race-list{display:grid;gap:4px}.race-row{display:grid;grid-template-columns:32px 1fr 24px 1fr auto;gap:5px;align-items:center;background:#0a2034;border:1px solid transparent;border-bottom-color:#24435a;color:#edf7ff;padding:8px 5px;text-align:left;border-radius:5px;font-size:11px}.race-row em{font-style:normal;background:#147de0;border-radius:4px;text-align:center;padding:3px}.race-row strong{font-size:9px;color:var(--green)}.race-row.selected{border-color:var(--blue);background:#123b59}.race-stars{color:var(--yellow);white-space:nowrap}.race-actions{margin-top:12px}.race-primary{display:block;text-align:center;background:#087cf4;color:white;text-decoration:none;padding:12px;border-radius:8px;font-size:12px;font-weight:800}.race-selected{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.race-selected .sample{width:100%}
 @media(max-width:600px){.race-toolbar{display:block}.race-date{display:inline-block;margin-top:10px}.race-tabs{grid-template-columns:repeat(2,1fr)}.race-summary{grid-template-columns:repeat(3,1fr)}.race-dashboard{grid-template-columns:1fr}.venue-grid{grid-template-columns:repeat(4,1fr)}.venue-card{padding:8px 3px}.race-row{grid-template-columns:30px 1fr 22px 1fr auto}.race-row strong{font-size:8px}}
 
- .entry-table th,.entry-table td{padding:10px 7px;border-bottom:1px solid var(--line);text-align:center;font-size:12px}.entry-table th{background:#102238;color:#9fb4c8}.entry-table td:nth-child(2){text-align:left;font-weight:700}.entry-table tr td:first-child{font-weight:900}.entry-table tr:nth-child(1) td:first-child{color:#fff;background:#e9edf2}.entry-table tr:nth-child(2) td:first-child{color:#fff;background:#334155}.entry-table tr:nth-child(3) td:first-child{color:#fff;background:#c74646}.entry-table tr:nth-child(4) td:first-child{color:#fff;background:#2878d0}.entry-table tr:nth-child(5) td:first-child{color:#fff;background:#e8c72c}.entry-table tr:nth-child(6) td:first-child{color:#fff;background:#25a879}</style></head><body>
+ .entry-table th,.entry-table td{padding:10px 7px;border-bottom:1px solid var(--line);text-align:center;font-size:12px}.entry-table th{background:#102238;color:#9fb4c8}.entry-table td:nth-child(2){text-align:left;font-weight:700}.entry-table tr td:first-child{font-weight:900}.entry-table tr:nth-child(1) td:first-child{color:#fff;background:#e9edf2}.entry-table tr:nth-child(2) td:first-child{color:#fff;background:#334155}.entry-table tr:nth-child(3) td:first-child{color:#fff;background:#c74646}.entry-table tr:nth-child(4) td:first-child{color:#fff;background:#2878d0}.entry-table tr:nth-child(5) td:first-child{color:#fff;background:#e8c72c}.entry-table tr:nth-child(6) td:first-child{color:#fff;background:#25a879}
+/* Readability pass: use the full mobile viewport and larger touch-friendly type */
+html,body{width:100%;min-width:0;max-width:100%;overflow-x:hidden}
+body{font-size:16px}
+.head,.wrap,.nav{width:100%;max-width:none}
+.wrap{padding:16px}
+.race-toolbar h1,.heading h1{font-size:30px}
+.race-toolbar p{font-size:15px;line-height:1.6}
+.race-toolbar small{font-size:13px}
+.race-date{font-size:15px;padding:13px 16px;min-height:48px}
+.race-tabs button{font-size:14px;padding:15px 8px;min-height:52px}
+.race-summary{gap:9px}
+.race-summary div{padding:14px 6px;min-height:88px}
+.race-summary small,.venue-facts small{font-size:13px}
+.race-summary b{font-size:23px}
+.race-dashboard .panel{padding:16px}
+.race-dashboard .panel h2{font-size:19px}
+#scheduleStatus{font-size:14px;line-height:1.7}
+.venue-grid{gap:8px}
+.venue-card{min-height:76px;padding:12px 8px;text-align:left}
+.venue-card b{font-size:16px}
+.venue-card small{font-size:12px;margin:5px 0 0 14px}
+.venue-dot{width:10px;height:10px}
+.venue-detail-head{padding:16px}
+.venue-detail-head h2{font-size:23px}
+.venue-facts{padding:14px;gap:12px}
+.venue-facts b{font-size:14px}
+.race-row{font-size:14px;padding:13px 8px;min-height:48px;grid-template-columns:38px 1fr 28px 1fr auto;gap:7px}
+.race-row strong{font-size:11px}
+.race-primary{font-size:15px;padding:15px}
+.race-selected{font-size:16px}
+.race-selected .sample{font-size:12px}
+.entry-table th,.entry-table td{font-size:14px;padding:13px 8px}
+.sample{font-size:12px}
+@media(max-width:600px){
+ .wrap{padding:14px 14px 38px}
+ .race-summary{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .race-dashboard{grid-template-columns:minmax(0,1fr)}
+ .venue-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .venue-card{min-height:78px}
+ .race-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .race-toolbar h1{font-size:29px}
+ .nav a{font-size:11px}
+ .nav b{font-size:21px}
+}
+</style></head><body>
 <header class="head"><div class="brand">KRESTIVA AI<small>BOAT RACE INTELLIGENCE</small></div><span class="tag">BEGINNER MODE</span></header><main class="wrap">
 <section class="screen" id="home"><div class="help"><b>この画面でできること</b><br>開催場を選び、AI予想や成績を確認できます。迷ったら「レース」から始めましょう。</div><div class="hero"><small>TODAY'S BOAT RACE</small><h1>今日のボートレース</h1><p>開催・予想・成績をひと目で確認できます</p></div><div class="grid"><a class="tile" href="#races"><b>🚤</b>レース選択</a><a class="tile" href="#prediction"><b>✦</b>AI予想</a><a class="tile" href="#funds"><b>▤</b>資金配分</a><a class="tile" href="#results"><b>▥</b>成績分析</a></div><div class="panel"><h2>本日の開催（サンプル）</h2><div class="row">蒲郡（一般） <span class="tag">開催中</span></div><div class="row">鳴門（一般） <span class="tag">開催中</span></div><div class="row">住之江（一般） <span class="tag">開催中</span></div></div><div class="panel"><h2>今日の開催（デザイン用数値）</h2><div class="stats"><div><small>的中率</small><strong>52.3%</strong></div><div><small>回収率</small><strong>118.6%</strong></div><div><small>収支</small><strong>+¥186k</strong></div></div></div><p class="sample">※すべて架空のサンプルです。実際の予想・投票機能はありません。</p></section>
 <section class="screen" id="races">
