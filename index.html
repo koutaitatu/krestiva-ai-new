@@ -141,7 +141,8 @@ body{font-size:16px}
  const venueNames=["桐生","戸田","江戸川","平和島","多摩川","浜名湖","蒲郡","常滑","津","三国","びわこ","住之江","尼崎","鳴門","丸亀","児島","宮島","徳山","下関","若松","芦屋","福岡","唐津","大村"];
  const codeToName={1:"桐生",2:"戸田",3:"江戸川",4:"平和島",5:"多摩川",6:"浜名湖",7:"蒲郡",8:"常滑",9:"津",10:"三国",11:"びわこ",12:"住之江",13:"尼崎",14:"鳴門",15:"丸亀",16:"児島",17:"宮島",18:"徳山",19:"下関",20:"若松",21:"芦屋",22:"福岡",23:"唐津",24:"大村"};
  const cards=[...document.querySelectorAll('.venue-card')];
- const list=document.querySelector('.race-list');\n const entryRows=document.getElementById('entryRows'),entryTitle=document.getElementById('entryTitle'),entryStatus=document.getElementById('entryStatus');
+ const list=document.querySelector('.race-list');
+ const entryRows=document.getElementById('entryRows'),entryTitle=document.getElementById('entryTitle'),entryStatus=document.getElementById('entryStatus');
  const status=document.getElementById('scheduleStatus');
  const tag=document.getElementById('scheduleTag');
  const meeting=document.getElementById('meetingInfo');
@@ -165,7 +166,8 @@ body{font-size:16px}
   cards.forEach(b=>b.classList.toggle('selected',b.dataset.venue===currentVenue));
   ["prediction","odds","funds"].forEach(id=>{const el=document.querySelector("#"+id+" .heading h1");if(el){const t=id==="prediction"?"AI予想":id==="odds"?"オッズ":"資金配分";el.textContent=t+"（"+currentVenue+" "+currentRace+"R）";}});
  }
- function renderEntry(race){if(!entryRows)return;entryRows.innerHTML='';if(entryTitle)entryTitle.textContent='出走表（'+currentVenue+' '+currentRace+'R）';const racers=race&&race.racers?race.racers:{};const keys=Object.keys(racers).sort((a,b)=>Number(a)-Number(b));if(!keys.length){entryRows.innerHTML='<tr><td colspan=\"6\">出走表データがありません</td></tr>';if(entryStatus)entryStatus.textContent='選択レースの出走表は未取得です。';return;}if(entryStatus)entryStatus.textContent='出走表データ取得済み（'+keys.length+'艇）';keys.forEach(k=>{const r=racers[k]||{};const tr=document.createElement('tr');const vals=[r.entry_number||k,r.name||'—',r.rank_number_source||r.rank_number||'—',r.national_win_rate??'—',r.national_top_2_percent??'—',r.motor_top_2_percent??'—'];vals.forEach(v=>{const td=document.createElement('td');td.textContent=String(v);tr.appendChild(td);});entryRows.appendChild(tr);});}\n function renderRaceList(stadium){
+ function renderEntry(race){if(!entryRows)return;entryRows.innerHTML='';if(entryTitle)entryTitle.textContent='出走表（'+currentVenue+' '+currentRace+'R）';const racers=race&&race.racers?race.racers:{};const keys=Object.keys(racers).sort((a,b)=>Number(a)-Number(b));if(!keys.length){entryRows.innerHTML='<tr><td colspan=\"6\">出走表データがありません</td></tr>';if(entryStatus)entryStatus.textContent='選択レースの出走表は未取得です。';return;}if(entryStatus)entryStatus.textContent='出走表データ取得済み（'+keys.length+'艇）';keys.forEach(k=>{const r=racers[k]||{};const tr=document.createElement('tr');const vals=[r.entry_number||k,r.name||'—',r.rank_number_source||r.rank_number||'—',r.national_win_rate??'—',r.national_top_2_percent??'—',r.motor_top_2_percent??'—'];vals.forEach(v=>{const td=document.createElement('td');td.textContent=String(v);tr.appendChild(td);});entryRows.appendChild(tr);});}
+ function renderRaceList(stadium){
   if(!list)return;
   list.innerHTML="";
   const races=stadium&&stadium.races?stadium.races:{};
